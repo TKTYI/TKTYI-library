@@ -4,7 +4,7 @@ __int128 mysq(__int128 N){
   while(n*n>N)n--;
   while((n+1)*(n+1)<=N)n++;
   return n;
-};
+}
 pair<__int128,__int128>Pell(__int128 D){
   __int128 a=-mysq(D),b=1,c=1;
   vector<__int128>A={-a};

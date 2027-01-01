@@ -17,8 +17,8 @@ typedef pair<ll,ll> pl;
 typedef pair<ll,pl> ppl;
 typedef pair<ll,ppl> pppl;
 typedef pair<ll,pppl> pppppl;
-#define rep(i,a,b) for(int i=(a);i<(b);i++)
-#define rrep(i,a,b) for(int i=(b)-1;i>=(a);i--)
+#define rep(i,a,b) for(ll i=(a);i<(b);i++)
+#define rrep(i,a,b) for(ll i=(b)-1;i>=(a);i--)
 #define all(a) begin(a),end(a)
 #define sz(a) (int)(a).size()
 #define F first
@@ -27,9 +27,13 @@ typedef pair<ll,pppl> pppppl;
 #define lb(A,x) (ll)(lower_bound(all(A),x)-A.begin())
 #define ub(A,x) (ll)(upper_bound(all(A),x)-A.begin())
 #define cou(A,x) (ll)(upper_bound(all(A),x)-lower_bound(all(A),x))
+#define uniq(v) sort(all(v)),(v).erase(unique(all(v)),(v).end())
 template<typename T>using min_priority_queue=priority_queue<T,vector<T>,greater<T>>;
-template<class T>bool chmax(T&a,T b){if(a<b){a=b;return 1;}return 0;}
-template<class T>bool chmin(T&a,T b){if(b<a){a=b;return 1;}return 0;}
+template<class A,class B>bool chmax(A&a,B b){return a<b&&(a=b,true);}
+template<class A,class B>bool chmin(A&a,B b){return b<a&&(a=b,true);}
+template<class A,class B>A ceil(A,B);
+template<class A,class B>A floor(A a,B b){return b<0?floor(-a,-b):a<0?-ceil(-a,b):a/b;}
+template<class A,class B>A ceil(A a,B b){return b<0?ceil(-a,-b):a<0?-floor(-a,b):a/b+(a%b!=0);}
 //*
 using mint=modint998244353;
 const ll mod=998244353;
